@@ -39,7 +39,7 @@
     "@types/react": "^19",
     "@types/set-value": "^4",
     "@types/traverse": "^0",
-    "glob": "^14",
+    "glob": "^15",
     "jest": "^30.5.2",
     "oxlint": "^1.96.0",
     "rimraf": "^6",
