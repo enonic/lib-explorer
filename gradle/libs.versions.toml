@@ -1,5 +1,5 @@
 [versions]
-graphql     = "3.0.0"
+graphql     = "3.1.0"
 cache       = "3.0.1"
 httpClient  = "4.0.1"
 license     = "4.0.1"
