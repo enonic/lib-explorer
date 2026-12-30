@@ -52,7 +52,7 @@
   },
   "overrides": {
     "glob": "$glob",
-    "minimatch": "^11.0.10"
+    "minimatch": "^11.0.31"
   },
   "private": true,
   "repository": {
